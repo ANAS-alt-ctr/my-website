@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Organise Karo - Business ERP",
+  "description": "Premium Business ERP with Inventory, POS Billing, Party Ledger, and AI-powered health analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
